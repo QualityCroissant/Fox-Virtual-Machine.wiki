@@ -73,45 +73,45 @@ Instructions:-
  </tr>
  <tr>
   <td>10</td>
-  <td>mv</td>
-  <td><i>register1 register2</i></td>
-  <td>Move the contents of <i>register1</i> into <i>register2</i></td>
+  <td>ai</td>
+  <td></td>
+  <td>Increment the <i>Accumulator</i> by 1</td>
  </tr>
  <tr>
   <td>11</td>
-  <td>mv</td>
-  <td><i>register1 register2</i></td>
-  <td>Move the contents of <i>register1</i> into <i>register2</i></td>
+  <td>ad</td>
+  <td></td>
+  <td>Decrement the <i>Accumulator</i> by 1</td>
  </tr>
  <tr>
   <td>12</td>
-  <td>mv</td>
-  <td><i>register1 register2</i></td>
-  <td>Move the contents of <i>register1</i> into <i>register2</i></td>
+  <td>a*</td>
+  <td></td>
+  <td>Multiply the contents of <i>Accumulator</i> by <i>Data</i> and store the result in <i>Accumulator</i></td>
  </tr>
  <tr>
   <td>13</td>
-  <td>mv</td>
-  <td><i>register1 register2</i></td>
-  <td>Move the contents of <i>register1</i> into <i>register2</i></td>
+  <td>a/</td>
+  <td></td>
+  <td>Divide the <i>Accumulator</i> by <i>Data</i> and store the result in <i>Accumulator</i></td>
  </tr>
  <tr>
   <td>14</td>
-  <td>mv</td>
-  <td><i>register1 register2</i></td>
-  <td>Move the contents of <i>register1</i> into <i>register2</i></td>
+  <td>a&</td>
+  <td></td>
+  <td>Logically AND the bits of <i>Accumulator</i> with the bits of <i>Data</i> and store the result in <i>Accumulator</i></td>
  </tr>
  <tr>
   <td>15</td>
-  <td>mv</td>
-  <td><i>register1 register2</i></td>
-  <td>Move the contents of <i>register1</i> into <i>register2</i></td>
+  <td>a|</td>
+  <td></td>
+  <td>Logically OR the bits of <i>Accumulator</i> with the bits of <i>Data</i> and store the result in <i>Accumulator</i></td>
  </tr>
  <tr>
   <td>16</td>
-  <td>mv</td>
-  <td><i>register1 register2</i></td>
-  <td>Move the contents of <i>register1</i> into <i>register2</i></td>
+  <td>a^</td>
+  <td></td>
+  <td>Logically XOR the bits of <i>Accumulator</i> with the bits of <i>Data</i> and store the result in <i>Accumulator</i></td>
  </tr>
  <tr>
   <td>17</td>
