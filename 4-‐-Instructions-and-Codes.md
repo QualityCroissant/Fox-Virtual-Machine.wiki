@@ -2,7 +2,7 @@ For this section, the mnemonics and abstractions used will be those implemented 
 
 As to how opcodes, operands, and data are stored in the binary format used by _Fox_, everything is, again, of a size matching the 64 bit word-size of the architecture overall. Each opcode, operand, or other datum are stored in a space of 64 bits each. Operands simply follow the opcode in the next arbitrary number of 64 bit slots, for the amount required for that opcode. For example, the instruction _a+_, which requires no operands, would only take up one 64 bit slot. However, the instruction _mv mdr acc_ would use three 64 bit slots, one for _mv_, the next for _mdr_, and the next for _acc_.
 
-Instructions:-
+<h3>Instructions</h3>
 
 <table>
  <tr>
@@ -179,4 +179,38 @@ Instructions:-
   <td></td>
   <td>Terminate program execution and initiate the shutdown process (should be included at the end of all programs that are expected to reach the end of their execution)</td>
  </tr>
+</table>
+
+<h3>Codes</h3>
+
+<table>
+ <tr>
+  <th>Memory Channel</th>
+  <th>Mnemonic</th>
+  <th>Description</th>
+ </tr>
+ <tr>
+  <td>0</td>
+  <td>mem</td>
+  <td>Main Memory</td>
+ </tr>
+ <tr>
+  <td>1</td>
+  <td>inp</td>
+  <td>Input</td>
+ </tr>
+ <tr>
+  <td>2</td>
+  <td>out</td>
+  <td>Output</td>
+ </tr>
+ <tr>
+  <td>3</td>
+  <td>cst</td>
+  <td>Callstack</td>
+ </tr>
+</table>
+
+<table>
+ 
 </table>
