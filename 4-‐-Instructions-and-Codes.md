@@ -163,20 +163,20 @@ Instructions:-
  </tr>
  <tr>
   <td>25</td>
-  <td>mv</td>
-  <td><i>register1 register2</i></td>
-  <td>Move the contents of <i>register1</i> into <i>register2</i></td>
+  <td>cl</td>
+  <td><i>address</i></td>
+  <td>Jump to <i>address</i> after pushing <i>CEA</i> onto the <i>Callstack</i></td>
  </tr>
  <tr>
   <td>26</td>
-  <td>mv</td>
-  <td><i>register1 register2</i></td>
-  <td>Move the contents of <i>register1</i> into <i>register2</i></td>
+  <td>rt</td>
+  <td></td>
+  <td>Jumpt to the address on the <i>Callstack</i> at <i>CSP</i>, then pop this address off of the <i>Callstack</i></td>
  </tr>
  <tr>
   <td>27</td>
-  <td>mv</td>
-  <td><i>register1 register2</i></td>
-  <td>Move the contents of <i>register1</i> into <i>register2</i></td>
+  <td>fi</td>
+  <td></td>
+  <td>Terminate program execution and initiate the shutdown process (should be included at the end of all programs that are expected to reach the end of their execution)</td>
  </tr>
 </table>
