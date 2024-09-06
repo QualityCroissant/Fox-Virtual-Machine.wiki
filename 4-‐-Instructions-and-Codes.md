@@ -43,33 +43,33 @@ Instructions:-
  </tr>
  <tr>
   <td>5</td>
-  <td>mv</td>
-  <td><i>register1 register2</i></td>
-  <td>Move the contents of <i>register1</i> into <i>register2</i></td>
+  <td>js</td>
+  <td><i>address</i></td>
+  <td>Set <i>CEA</i> to <i>address</i> if <i>Accumulator</i> is set (non-zero)</td>
  </tr>
  <tr>
   <td>6</td>
-  <td>mv</td>
-  <td><i>register1 register2</i></td>
-  <td>Move the contents of <i>register1</i> into <i>register2</i></td>
+  <td>jc</td>
+  <td><i>address</i></td>
+  <td>Set <i>CEA</i> to <i>address</i> if <i>Accumulator</i> is clear (zero)</td>
  </tr>
  <tr>
   <td>7</td>
-  <td>mv</td>
-  <td><i>register1 register2</i></td>
-  <td>Move the contents of <i>register1</i> into <i>register2</i></td>
+  <td>a+</td>
+  <td></td>
+  <td>Add the contents of <i>Data</i> to <i>Accumulator</i> and store the result in <i>Accumulator</i></td>
  </tr>
  <tr>
   <td>8</td>
-  <td>mv</td>
-  <td><i>register1 register2</i></td>
-  <td>Move the contents of <i>register1</i> into <i>register2</i></td>
+  <td>a-</td>
+  <td></td>
+  <td>Subtract the contents of <i>Data</i> from <i>Accumulator</i> and store the result in <i>Accumulator</i></td>
  </tr>
  <tr>
   <td>9</td>
-  <td>mv</td>
-  <td><i>register1 register2</i></td>
-  <td>Move the contents of <i>register1</i> into <i>register2</i></td>
+  <td>a!</td>
+  <td></td>
+  <td>Invert the bits of the <i>Accumulator</i></td>
  </tr>
  <tr>
   <td>10</td>
