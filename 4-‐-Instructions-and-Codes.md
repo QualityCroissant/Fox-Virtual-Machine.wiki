@@ -303,3 +303,9 @@ As to how opcodes, operands, and data are stored in the binary format used by _F
   <td>Do not process anything between the ; and a newline or end-of-file</td>
  </tr>
 </table>
+
+<h3>Things to watch out for</h3>
+
+_Fox Assembly_ uses whitespace to separate tokens. Any amount of whitespace can be used, but it must be included. For example, _zero= [0]b_ is valid syntax, but _zero=[0]b_ is not, and nor is _zero =[0]b_, nor _zero = [0]b_.
+
+At this point in time, hexadecimal numbers must use uppercase letters and not lowercase letters. This will be changed in-future, but for now something like _[5D]x_ is valid whilst _[5d]x_ is not.
