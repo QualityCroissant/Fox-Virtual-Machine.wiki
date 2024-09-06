@@ -298,4 +298,8 @@ As to how opcodes, operands, and data are stored in the binary format used by _F
   <td>[<i>number</i>]b</td>
   <td>Store the 64-bit base-2 (binary) <i>number</i> at this point</td>
  </tr>
+ <tr>
+  <td>; <i>...</i></td>
+  <td>Do not process anything between the ; and a newline or end-of-file</td>
+ </tr>
 </table>
