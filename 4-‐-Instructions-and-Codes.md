@@ -212,5 +212,44 @@ As to how opcodes, operands, and data are stored in the binary format used by _F
 </table>
 
 <table>
- 
+ <tr>
+  <th>Register</th>
+  <th>Mnemonic</th>
+  <th>Description</th>
+ </tr>
+ <tr>
+  <td>0</td>
+  <td>mch</td>
+  <td>Memory Channel</td>
+ </tr>
+ <tr>
+  <td>1</td>
+  <td>mar</td>
+  <td>Memory Address Register</td>
+ </tr>
+ <tr>
+  <td>2</td>
+  <td>mdr</td>
+  <td>Memory Data Register</td>
+ </tr>
+ <tr>
+  <td>3</td>
+  <td>acc</td>
+  <td>Accumulator</td>
+ </tr>
+ <tr>
+  <td>4</td>
+  <td>dat</td>
+  <td>Data</td>
+ </tr>
+ <tr>
+  <td>5</td>
+  <td>cea</td>
+  <td>Current Execution Address</td>
+ </tr>
+ <tr>
+  <td>6</td>
+  <td>csp</td>
+  <td>Callstack Pointer</td>
+ </tr>
 </table>
