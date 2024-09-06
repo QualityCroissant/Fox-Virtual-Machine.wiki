@@ -115,51 +115,51 @@ Instructions:-
  </tr>
  <tr>
   <td>17</td>
-  <td>mv</td>
-  <td><i>register1 register2</i></td>
-  <td>Move the contents of <i>register1</i> into <i>register2</i></td>
+  <td>al</td>
+  <td></td>
+  <td>Left shift bits of <i>Accumulator</i> by 1, <i>Data</i> amount of times</td>
  </tr>
  <tr>
   <td>18</td>
-  <td>mv</td>
-  <td><i>register1 register2</i></td>
-  <td>Move the contents of <i>register1</i> into <i>register2</i></td>
+  <td>ar</td>
+  <td></td>
+  <td>Right shift bits of <i>Accumulator</i> by 1, <i>Data</i> amount of times</td>
  </tr>
  <tr>
   <td>19</td>
-  <td>mv</td>
-  <td><i>register1 register2</i></td>
-  <td>Move the contents of <i>register1</i> into <i>register2</i></td>
+  <td>gt</td>
+  <td></td>
+  <td>Set the <i>Accumulator</i> to non-zero if it is greater than <i>Data</i>, otherwise set it to zero</td>
  </tr>
  <tr>
   <td>20</td>
-  <td>mv</td>
-  <td><i>register1 register2</i></td>
-  <td>Move the contents of <i>register1</i> into <i>register2</i></td>
+  <td>lt</td>
+  <td></td>
+  <td>Set the <i>Accumulator</i> to non-zero if it is less than <i>Data</i>, otherwise set it to zero</td>
  </tr>
  <tr>
   <td>21</td>
-  <td>mv</td>
-  <td><i>register1 register2</i></td>
-  <td>Move the contents of <i>register1</i> into <i>register2</i></td>
+  <td>ge</td>
+  <td></td>
+  <td>Set the <i>Accumulator</i> to non-zero if it is greater than or equal to <i>Data</i>, otherwise set it to zero</td>
  </tr>
  <tr>
   <td>22</td>
-  <td>mv</td>
-  <td><i>register1 register2</i></td>
-  <td>Move the contents of <i>register1</i> into <i>register2</i></td>
+  <td>le</td>
+  <td></td>
+  <td>Set the <i>Accumulator</i> to non-zero if it is less than or equal to <i>Data</i>, otherwise set it to zero</td>
  </tr>
  <tr>
   <td>23</td>
-  <td>mv</td>
-  <td><i>register1 register2</i></td>
-  <td>Move the contents of <i>register1</i> into <i>register2</i></td>
+  <td>eq</td>
+  <td></td>
+  <td>Set the <i>Accumulator</i> to non-zero if it is equal to <i>Data</i>, otherwise set it to zero</td>
  </tr>
  <tr>
   <td>24</td>
-  <td>mv</td>
-  <td><i>register1 register2</i></td>
-  <td>Move the contents of <i>register1</i> into <i>register2</i></td>
+  <td>ne</td>
+  <td></td>
+  <td>Set the <i>Accumulator</i> to non-zero if it is not equal to <i>Data</i>, otherwise set it to zero</td>
  </tr>
  <tr>
   <td>25</td>
