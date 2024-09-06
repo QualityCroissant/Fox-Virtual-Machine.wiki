@@ -171,7 +171,7 @@ As to how opcodes, operands, and data are stored in the binary format used by _F
   <td>26</td>
   <td>rt</td>
   <td></td>
-  <td>Jumpt to the address on the <i>Callstack</i> at <i>CSP</i>, then pop this address off of the <i>Callstack</i></td>
+  <td>Jump to the address on the <i>Callstack</i> at <i>CSP</i>, then pop this address off of the <i>Callstack</i></td>
  </tr>
  <tr>
   <td>27</td>
