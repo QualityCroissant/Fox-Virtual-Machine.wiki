@@ -253,3 +253,49 @@ As to how opcodes, operands, and data are stored in the binary format used by _F
   <td>Callstack Pointer</td>
  </tr>
 </table>
+
+<h3><i>Fox Assembly</i>-Specific Syntaxes</h3>
+
+<table>
+ <tr>
+  <th>Syntax</th>
+  <th>Meaning</th>
+ </tr>
+ <tr>
+  <td><i>label</i>= <i>...</i></td>
+  <td>Replace all instances of <i>label</i> with <i>...</i> for the entirety of the source document
+ </tr>
+ <tr>
+  <td>
+   <table>
+    <tr>
+     <td><i>label</i>:</td>
+    </tr>
+    <tr>
+     <td><i>label</i>: <i>...</i></td>
+    </tr>
+   </table>
+  </td>
+  <td>Replace all instances of <i>label</i> with the address of the instruction that it is placed before for the entirety of the source document</td>
+ </tr>
+ <tr>
+  <td>[<i>text</i>]s</td>
+  <td>Store the bytes of <i>text</i> from this point downwards, each byte at the lowest byte of their own 64 bit cell</td>
+ </tr>
+ <tr>
+  <td>[<i>number</i>]d</td>
+  <td>Store the 64-bit base-10 (decimal) <i>number</i> at this point</td>
+ </tr>
+ <tr>
+  <td>[<i>number</i>]x</td>
+  <td>Store the 64-bit base-16 (hexadecimal) <i>number</i> at this point</td>
+ </tr>
+ <tr>
+  <td>[<i>number</i>]o</td>
+  <td>Store the 64-bit base-8 (octal) <i>number</i> at this point</td>
+ </tr>
+ <tr>
+  <td>[<i>number</i>]b</td>
+  <td>Store the 64-bit base-2 (binary) <i>number</i> at this point</td>
+ </tr>
+</table>
