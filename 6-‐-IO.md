@@ -32,3 +32,11 @@ Operations to secondary storage work on the basis of controlling the position of
   <td>st</td>
   <td>The lowest byte in <i>MDR</i> overwrites the byte on the disk at the file-pointer, and then the file-pointer is incremented by 1</td>
 </table>
+
+<h3>Screen Buffer</h3>
+
+The handling for screen buffer operations is currently unimplemented.
+
+<h3>External Peripherals</h3>
+
+The handling for operations to external peripherals is currently unimplemented.
