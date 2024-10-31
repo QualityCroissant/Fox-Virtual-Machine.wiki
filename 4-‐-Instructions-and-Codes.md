@@ -256,7 +256,7 @@ As to how opcodes, operands, and data are stored in the binary format used by _F
 
 <h3>Memory-Channel-Specific Addresses</h3>
 
-If _Input_ or _Output_ are the selected _Memory Channel_, the possible values for _MAR_ mean different things.
+If _Input_ or _Output_ is the selected _Memory Channel_, the possible values for _MAR_ mean different things.
 
 <table>
  <tr>
