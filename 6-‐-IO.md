@@ -15,5 +15,20 @@ Operations to secondary storage work on the basis of controlling the position of
   <th>Operation Performed</th>
  </tr>
  <tr>
+  <td rowspan="2">inp</td>
+  <td>ld</td>
+  <td>The position of the file-pointer is placed in <i>MDR</i> (it is 0 at the start of the disk)</td>
  </tr>
+ <tr>
+  <td>st</td>
+  <td>The position of the file-pointer is set to the contents of <i>MDR</i> (0 is the start of the disk)</td>
+ </tr>
+ <tr>
+  <td rowspan="2">out</td>
+  <td>ld</td>
+  <td>The byte on the disk at the file-pointer overwrites <i>MDR</i>, and then the file-pointer is incremented by 1</td>
+ </tr>
+ <tr>
+  <td>st</td>
+  <td>The lowest byte in <i>MDR</i> overwrites the byte on the disk at the file-pointer, and then the file-pointer is incremented by 1</td>
 </table>
