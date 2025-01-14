@@ -70,10 +70,22 @@ Each instruction supported by the _Graphics API_ can be seen in the table below:
   <td>Set the title of the window to a new <i>title</i>, of <i>length</i> characters.</td>
  </tr>
  <tr>
-  <td>2</td>
+  <td>3</td>
   <td>visible</td>
   <td>SET_WINDOW_VISIBILITY</td>
   <td>Set whether or not the window is visible on the screen. If <i>visible</i> is non-zero, the window will be visible.</td>
+ </tr>
+ <tr>
+  <td>4</td>
+  <td>fullscreen</td>
+  <td>SET_WINDOW_FULLSCREEN</td>
+  <td>Set whether or not the window is fullscreen (using the primary monitor). If <i>fullscreen</i> is non-zero, the window will be fullscreen.</td>
+ </tr>
+ <tr>
+  <td>5</td>
+  <td>vsync</td>
+  <td>SET_WINDOW_VSYNC</td>
+  <td>Set whether or not the window uses vsync. If <i>vsync</i> is zero, vsync is disabled; otherwise, the swap interval is set to <i>vsync</i>. This should be 1 for standard vsync.</td>
  </tr>
  <tr>
  </tr>
