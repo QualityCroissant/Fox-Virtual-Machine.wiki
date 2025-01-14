@@ -35,7 +35,49 @@ Operations to secondary storage work on the basis of controlling the position of
 
 <h3>Screen Buffer</h3>
 
-The handling for screen buffer operations is currently unimplemented.
+As of v0.4-alpha, graphical operations are supported via the _Screen Buffer_. Because of the complexity of graphics operations, the way these are handled is implemented in a fairly different way to the other I/O operations.
+
+Each operation involving the _Screen Buffer_ requires a _st_ operation in the _inp_ or _out_ file (either can be used), at address 3 in _MAR_. The value in _MDR_ must not the instruction itself, but rather the memory address of the instruction in _MEM_. This is because each instruction takes up a variable number of cells.
+
+The structure of an instruction passed to the _Graphics API_ is always the instruction itself, followed by the parameters it expects.
+Some instructions return values. They do this by overwriting the memory in the cells after the instruction opcode. This means these cells must be occupied before executing these instructions.
+
+Each instruction supported by the _Graphics API_ can be seen in the table below:-
+
+<table>
+ <tr>
+  <th>Instruction</th>
+  <th>Parameters</th>
+  <th>Name</th>
+  <th>Description</th>
+ </tr>
+ <tr>
+  <td>0</td>
+  <td>width, height</td>
+  <td>SET_WINDOW_DIMENSIONS</td>
+  <td>Set the <i>width</i> and <i>height</i> of the window, in pixels.</td>
+ </tr>
+ <tr>
+  <td>1</td>
+  <td>width, height, depth</td>
+  <td>SET_WORKING_DIMENSIONS</td>
+  <td>Set the maximum values for <i>width</i>, <i>height</i>, and <i>depth</i> of the world, as referenced by the program.</td>
+ </tr>
+ <tr>
+  <td>2</td>
+  <td>length, title</td>
+  <td>SET_WINDOW_TITLE</td>
+  <td>Set the title of the window to a new <i>title</i>, of <i>length</i> characters.</td>
+ </tr>
+ <tr>
+  <td>2</td>
+  <td>visible</td>
+  <td>SET_WINDOW_VISIBILITY</td>
+  <td>Set whether or not the window is visible on the screen. If <i>visible</i> is non-zero, the window will be visible.</td>
+ </tr>
+ <tr>
+ </tr>
+</table>
 
 <h3>External Peripherals</h3>
 
