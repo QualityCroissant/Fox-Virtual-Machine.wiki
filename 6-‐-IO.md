@@ -91,7 +91,37 @@ Each instruction supported by the _Graphics API_ can be seen in the table below:
   <td>6</td>
   <td>r, g, b, a, x0, y0, z0, x1, y1, z1, x2, z2, y2</td>
   <td>DRAW_TRIANGLE</td>
-  <td>Draw a triangle of colour (<i>r</i>, <i>g</i>, <i>b</i>, <i>a</i>) (0-255), with vertexes at (<i>x0</i>, <i>y0</i>, <i>z0</i>), (<i>x1</i>, <i>y1</i>, <i>z1</i>), (<i>x2</i>, <i>y2</i>, <i>z2</i>)
+  <td>Draw a triangle of colour (<i>r</i>, <i>g</i>, <i>b</i>, <i>a</i>) (0-255), with vertexes at (<i>x0</i>, <i>y0</i>, <i>z0</i>), (<i>x1</i>, <i>y1</i>, <i>z1</i>), (<i>x2</i>, <i>y2</i>, <i>z2</i>).
+ </tr>
+ <tr>
+  <td>7</td>
+  <td></td>
+  <td>SWAP_BUFFERS</td>
+  <td>Swap the buffers (draw the _Screen Buffer_ to the screen).</td>
+ </tr>
+ <tr>
+  <td>8</td>
+  <td>projection</td>
+  <td>SET_PROJECTION</td>
+  <td>Set the projection used to draw. If _projection_ is 0, orthographic projection is used; otherwise, perspective projection is used.</td>
+ </tr>
+ <tr>
+  <td>9</td>
+  <td></td>
+  <td>CLEAR_BUFFERS</td>
+  <td>Clears the depth and colour buffers for the screen.</td>
+ </tr>
+ <tr>
+  <td>10</td>
+  <td>closure</td>
+  <td>GET_WINDOW_SHOULD_CLOSE</td>
+  <td>Sets _closure_ to non-zero if the window should close (i.e. if the user has pressed 'close').</td>
+ </tr>
+ <tr>
+  <td>11</td>
+  <td>width, height</td>
+  <td>GET_WINDOW_DIMENSIONS</td>
+  <td>Set _width_ and _height_ to the current dimensions of the window in pixels.</td>
  </tr>
 </table>
 
