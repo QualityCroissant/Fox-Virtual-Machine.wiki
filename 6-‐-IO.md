@@ -88,6 +88,10 @@ Each instruction supported by the _Graphics API_ can be seen in the table below:
   <td>Set whether or not the window uses vsync. If <i>vsync</i> is zero, vsync is disabled; otherwise, the swap interval is set to <i>vsync</i>. This should be 1 for standard vsync.</td>
  </tr>
  <tr>
+  <td>6</td>
+  <td>r, g, b, a, x0, y0, z0, x1, y1, z1, x2, z2, y2</td>
+  <td>DRAW_TRIANGLE</td>
+  <td>Draw a triangle of colour (<i>r</i>, <i>g</i>, <i>b</i>, <i>a</i>) (0-255), with vertexes at (<i>x0</i>, <i>y0</i>, <i>z0</i>), (<i>x1</i>, <i>y1</i>, <i>z1</i>), (<i>x2</i>, <i>y2</i>, <i>z2</i>)
  </tr>
 </table>
 
