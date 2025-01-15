@@ -1,10 +1,10 @@
-![image](https://github.com/user-attachments/assets/413ebfd6-6765-406f-bb44-1f5c2b7d7008)
+![Fox Architecture](https://github.com/user-attachments/assets/413ebfd6-6765-406f-bb44-1f5c2b7d7008)
 _Fox_ architecture is inspired primarily by x86/x64 and a little by PIC Microcontroller architecture. However, it is more simplistic than both of these systems in multiple ways. By staying familiar and not trying to introduce too many new concepts, the aim is to make the architecture as easy to work with as possible.
 
 In _Fox_, every size matches the word-size of 64 bits (8 bytes): opcodes are 64 bits, operands are 64 bits each, memory addresses are 64 bits each, the data at the addresses in memory take 64 bits each, etc. However, there is one exception to this rule, and that is reading/writing to _Input_ and _Output_, for _Standard I/O_ and _Secondary Storage_. In this case, only the lowest byte of the Memory Data Register is written or read to (_Fox_ uses little-Endian). As of v0.1-alpha, setting the position of _Disk_ access only uses the first four bytes of the _MDR_, and treats them as a signed integer, too.
 
 To describe the inner-workings of _Fox_ architecture in a more clear way, here is a flowchart showing the steps taken from boot-to-end of any given ROM:
-![image](https://github.com/user-attachments/assets/41d4efdf-7260-4459-b119-03e50d88743a)
+![Fox Execution](https://github.com/user-attachments/assets/6e658968-e976-48be-abb1-7e5ac6a951f9)
 Concerning I/O, this is the main way that a given process can interact with everything on the machine, not just external Input and Output: both Main Memory and the Callstack are interacted with through this facet as well.
 
 Every I/O operation is performed using the _MAR_, the _MDR_, and the _MCH_. The _MCH_, or _Memory Channel_, is used to select which area of I/O read/write operations will affect. It can contain the values 0, 1, 2, 3, for _Main Memory_, _Input_, _Output_, and _Callstack_ respectively. Any read/write operations will reference the value in _MCH_ in order to determine how the values in _MAR_ and _MDR_ should be handled.
