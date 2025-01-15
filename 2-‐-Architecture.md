@@ -1,4 +1,4 @@
-![Fox Architecture](https://github.com/user-attachments/assets/413ebfd6-6765-406f-bb44-1f5c2b7d7008)
+![Fox Architecture](https://github.com/user-attachments/assets/cfcc0260-ff02-46da-bfef-314ae26411e3)
 _Fox_ architecture is inspired primarily by x86/x64 and a little by PIC Microcontroller architecture. However, it is more simplistic than both of these systems in multiple ways. By staying familiar and not trying to introduce too many new concepts, the aim is to make the architecture as easy to work with as possible.
 
 In _Fox_, every size matches the word-size of 64 bits (8 bytes): opcodes are 64 bits, operands are 64 bits each, memory addresses are 64 bits each, the data at the addresses in memory take 64 bits each, etc. However, there is one exception to this rule, and that is reading/writing to _Input_ and _Output_, for _Standard I/O_ and _Secondary Storage_. In this case, only the lowest byte of the Memory Data Register is written or read to (_Fox_ uses little-Endian). As of v0.1-alpha, setting the position of _Disk_ access only uses the first four bytes of the _MDR_, and treats them as a signed integer, too.
