@@ -1,4 +1,4 @@
-FVM is split into two parts: the assembler, and the virtual machine. One does not need to use the assembler to write programs, though it is provided to abstract machine-code writing whilst there is no high-level languages that use FVM as a backend! The creation of such things would be very welcomed.
+FVM is split into two parts: the assembler, and the virtual machine. One does not need to use the assembler to write programs, though it is provided to abstract machine-code writing whilst there are no high-level languages that use FVM as a backend! The creation of such things would be very welcomed.
 
 The virtual machine is called _fvmr_, for _Fox Virtual Machine Runtime_, whilst the assembler is called _fvma_, for _Fox Virtual Machine Assembler_. Currently, the runtime sources two files for usage: the _disk_ file, and the _rom_ file. These are located in the _hardware_ directory.
 
