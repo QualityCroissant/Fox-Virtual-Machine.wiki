@@ -273,7 +273,7 @@ If _Input_ or _Output_ is the selected _Memory Channel_, the possible values for
  </tr>
  <tr>
   <td>2</td>
-  <td>Screen Buffer (currently unimplemented)</td>
+  <td>Screen Buffer (implemented as of v0.4-alpha)</td>
  </tr>
  <tr>
   <td>3</td>
