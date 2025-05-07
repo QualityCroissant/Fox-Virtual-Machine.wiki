@@ -2,54 +2,29 @@
 Here is an example of a program that prints “Hello, world!” to Standard Output:
 
 ```
-		jm start
+                        pl string mar   ; Start printing at the beginning of the "Hello, world!\n\0" string
 
-		; Variable declarations:
+print:                  pl mem mch      ; Get the character of the string
+                        ld
 
-charptr: 	message
-message: 	[Hello, world!]s [10]d [0]b
+                        mv mdr acc      ; If it's 0, end the program
+                        jc print_end
 
-		; Runtime:
+                        mv mar acc      ; Increment the address for the next character
+                        ai
+                        mv acc dat
 
-start:	        pl mem mch
+                        pl out mch      ; Print the character
+                        pl [0]d mar
+                        st
 
-		; Go through each of the letters and print them out:
+                        mv dat mar      ; Set mar to get the next character
 
-loop:  	        pl charptr mar ; Get the current letter:
-		ld
+                        jm print        ; Go to print the next character
 
-		mv mdr mar
-		ld
+print_end:              fi
 
-		; If the letter is 0, finish execution:
-
-		mv mdr acc
-		jc end
-
-		; Output letter:
-
-		pl out mch
-		pl [0]b mar
-		st
-
-		; Increment character pointer:
-
-		pl mem mch
-
-		pl charptr mar
-		ld
-		mv mdr acc
-		ai
-		mv acc mdr
-		st
-
-		; Go back to the beginning of the loop:
-
-		jm loop
-
-		; Finish execution:
-
-end:		fi
+string:                 [Hello, world!]s [10]d [0]d
 ```
 ### FizzBuzz
 Here is an implementation of the classic FizzBuzz challenge (I am definitely aware that there are optimisations that could be made to this!):
