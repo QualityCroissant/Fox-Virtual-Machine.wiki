@@ -125,7 +125,7 @@ Each instruction supported by the _Graphics API_ can be seen in the table below:
  </tr>
 </table>
 
-The coördinate system used to draw to the screen references (0, 0, -1) as the bottom-left (negative numbers are in 2's-complement form). Positive x is rightwards, positive y is upwards, and negative x is forwards (away from the camera). anything greater than -1 is not visible on the screen.
+The coördinate system used to draw to the screen references (0, 0, -1) as the bottom-left (negative numbers are in 2's-complement form). Positive x is rightwards, positive y is upwards, and negative z is forwards (away from the camera). anything greater than -1 is not visible on the screen.
 
 The default width, height, and depth of the working-dimensions (the maximum values of x, y, and z), are 1280, 720, and 1280 respectively.
 The default projection mode is orthographic.
