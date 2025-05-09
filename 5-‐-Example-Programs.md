@@ -26,6 +26,127 @@ print_end:              fi
 
 string:                 [Hello, world!]s [10]d [0]d
 ```
+### To Uppercase
+Here is a program that prompts the user to enter a string, and converts the ASCII letters of the string to uppercase:
+```
+                        pl string mar ; Prompt the user to enter a string for conversion
+                        cl print
+                        pl string acc ; Read in their response
+                        cl scan
+
+                        pl string mar ; Convert the string to uppercase
+                        cl to_uppercase
+                        pl string mar ; Print it
+                        cl print
+
+                        fi
+                        
+print:                  pl mem mch ; Expects string address in mar
+                        ld
+
+                        ; Check if the current character is 0:
+
+                        mv mdr acc
+                        jc print_end ; If so, return
+
+                        ; Set the reading-position to the next character:
+
+                        mv mar acc
+                        ai
+                        mv acc dat
+
+                        ; Print the current character:
+
+                        pl out mch
+                        pl [0]d mar
+                        st
+
+                        ; Restart the loop:
+
+                        mv dat mar
+
+                        jm print
+
+                        ; Function end:
+
+print_end:              rt
+
+scan:                   pl inp mch ; Expects string address in acc
+
+                        ; Get the char from input:
+
+                        pl [0]d mar
+                        ld
+
+                        ; Store it and a 0 after it, in-doing-so setting the position of the written 0 to be where the next read-character is written
+
+                        pl mem mch
+                        mv acc mar
+                        st
+                        ai
+                        mv acc mar
+                        mv mdr acc
+                        pl [0]d mdr
+                        st
+
+                        ; Check if the read-character was a newline, and if so, return:
+
+                        pl [10]d dat
+                        eq
+                        js scan_end
+
+                        ; Otherwise, restart the loop:
+                        
+                        mv mar acc
+
+                        jm scan
+
+                        ; Function end:
+
+scan_end:               rt
+
+to_uppercase:           pl mem mch ; Expects string address in mar
+to_uppercase_loop:      ld
+
+                        ; Check if the current character in the string is 0:
+
+                        mv mdr acc
+                        jc to_uppercase_end ; If so, return
+
+                        ; Check if the current character is a lowercase letter:
+
+                        mv mdr acc
+                        pl [a]s dat
+                        ge
+                        jc to_uppercase_next ; If not, move onto the next character
+                        mv mdr acc
+                        pl [z]s dat
+                        le
+                        jc to_uppercase_next ; ^
+
+                        ; If it is, convert it to uppercase:
+
+                        mv mdr acc
+                        pl [0010'0000]b dat
+                        a-
+                        mv acc mdr
+                        st
+
+                        ; Move onto the next character:
+
+to_uppercase_next:      mv mar acc
+                        ai
+                        mv acc mar
+
+                        jm to_uppercase_loop ; Restart the loop
+
+                        ; Function end:
+                        
+to_uppercase_end:       rt
+
+string:                 [Enter string for conversion: ]s [0]d
+```
+
 ### FizzBuzz
 Here is an implementation of the classic FizzBuzz challenge (I am definitely aware that there are optimisations that could be made to this!):
 ```
