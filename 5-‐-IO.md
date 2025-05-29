@@ -37,7 +37,7 @@ Operations to secondary storage work on the basis of controlling the position of
 
 As of v0.4-alpha, graphical operations are supported via the _Screen Buffer_. Because of the complexity of graphics operations, the way these are handled is implemented in a fairly different way to the other I/O operations.
 
-Each operation involving the _Screen Buffer_ requires a _st_ operation in the _inp_ or _out_ file (either can be used), at address 3 in _MAR_. The value in _MDR_ must not the instruction itself, but rather the memory address of the instruction in _MEM_. This is because each instruction takes up a variable number of cells.
+Each operation involving the _Screen Buffer_ requires a _st_ operation in the _inp_ or _out_ file (either can be used), at address 2 in _MAR_. The value in _MDR_ must not the instruction itself, but rather the memory address of the instruction in _MEM_. This is because each instruction takes up a variable number of cells.
 
 The structure of an instruction passed to the _Graphics API_ is always the instruction itself, followed by the parameters it expects.
 Some instructions return values. They do this by overwriting the memory in the cells after the instruction opcode. This means these cells must be occupied before executing these instructions.
