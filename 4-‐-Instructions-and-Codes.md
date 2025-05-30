@@ -252,6 +252,46 @@ As to how opcodes, operands, and data are stored in the binary format used by _F
   <td>csp</td>
   <td>Callstack Pointer</td>
  </tr>
+ <tr>
+  <td>7</td>
+  <td>gp0</td>
+  <td>General Purpose Register 0</td>
+ </tr>
+ <tr>
+  <td>8</td>
+  <td>gp1</td>
+  <td>General Purpose Register 1</td>
+ </tr>
+ <tr>
+  <td>9</td>
+  <td>gp2</td>
+  <td>General Purpose Register 2</td>
+ </tr>
+ <tr>
+  <td>10</td>
+  <td>gp3</td>
+  <td>General Purpose Register 3</td>
+ </tr>
+ <tr>
+  <td>11</td>
+  <td>gp4</td>
+  <td>General Purpose Register 4</td>
+ </tr>
+ <tr>
+  <td>12</td>
+  <td>gp5</td>
+  <td>General Purpose Register 5</td>
+ </tr>
+ <tr>
+  <td>13</td>
+  <td>gp6</td>
+  <td>General Purpose Register 6</td>
+ </tr>
+ <tr>
+  <td>14</td>
+  <td>gp7</td>
+  <td>General Purpose Register 7</td>
+ </tr>
 </table>
 
 <h3>Memory-Channel-Specific Addresses</h3>
