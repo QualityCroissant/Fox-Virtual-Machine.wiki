@@ -166,7 +166,7 @@ As of v0.8-beta, input from the keyboard can be detected and read, when the wind
 
 GLFW key codes are numbers assigned to keyboard-keys which aim to be the same for all platforms. Different platforms will send different scancodes for the same keys, though they will remain consistent for the individual platforms. A list of them can be found <a href="https://www.glfw.org/docs/latest/group__keys.html">here</a>.
 
-The modifiers and action that are a part of each keypress are also from GLFW. The bits for the byte for modifiers will have a value of 1 for every modifier that is active for the keypress and 0 for every modifier that isn't. Which bits mean what modifiers can be found <a href="https://www.glfw.org/docs/latest/group__mods.html">here</a>. The action byte can have one of the following values, depending on what the keypress event was:
+The modifiers and action that are a part of each keypress are also from GLFW. The bits for the byte for modifiers will have a value of 1 for every modifier that is active for the keypress and 0 for every modifier that isn't. Which bits mean what modifiers can be found <a href="https://www.glfw.org/docs/latest/group__mods.html">here</a>. The action byte can have one of the following values, depending on what the keypress event was:-
 
 <table>
  <tr>
