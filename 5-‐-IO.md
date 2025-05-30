@@ -135,6 +135,58 @@ VSYNC is off by default.
 The buffers are not cleared when the program starts, and the window is hidden in windowed-mode (not fullscreen) by default.
 Executing the _fi_ instruction will close the window as the VM shuts down.
 
-<h3>External Peripherals</h3>
+<h3>Keyboard</h3>
 
-The handling for operations to external peripherals is currently unimplemented.
+As of v0.8-beta, input from the keyboard can be detected and read, when the window for the screen buffer is made visible and selected by the user. Keypresses are stored in a buffer (the _Keypress Queue_) from which they can be read. The handling of keyboard operations is done in a similar manor to that of _Secondary Storage_ operations:-
+
+<table>
+ <tr>
+  <th>Memory Channel</th>
+  <th>Instruction</th>
+  <th>Operation Performed</th>
+ </tr>
+ <tr>
+  <td rowspan="2">inp</td>
+  <td>ld</td>
+  <td>The next keypress event in the <i>Keypress Queue</i> is dequeued and placed in the MDR in the format<br>[2 bytes 0s][1 byte action][1 byte modifiers][4 bytes GLFW key code].<br>If there are no keypresses in the <i>Keypress Queue</i>, the MDR is set to 0.</td>
+ </tr>
+ <tr>
+  <td>st</td>
+  <td>The next keypress event in the <i>Keypress Queue</i> is dequeued and placed in the MDR in the format<br>[2 bytes 0s][1 byte action][1 byte modifiers][4 bytes plaftorm-specific scancode].<br>If there are no keypresses in the <i>Keypress Queue</i>, the MDR is set to 0.</td>
+ </tr>
+ <tr>
+  <td rowspan="2">out</td>
+  <td>ld</td>
+  <td>The number of keypresses in the <i>Keypress Queue</i> is placed in the MDR</td>
+ </tr>
+ <tr>
+  <td>st</td>
+  <td>The value stored in the MDR is interpreted as a GLFW key code, and translated into its corresponding platform-specific scancode. This value then overwrites the MDR.</td>
+</table>
+
+GLFW key codes are numbers assigned to keyboard-keys which aim to be the same for all platforms. Different platforms will send different scancodes for the same keys, though they will remain consistent for the individual platforms. A list of them can be found <a href="https://www.glfw.org/docs/latest/group__keys.html">here</a>.
+
+The modifiers and action that are a part of each keypress are also from GLFW. The bits for the byte for modifiers will have a value of 1 for every modifier that is active for the keypress and 0 for every modifier that isn't. Which bits mean what modifiers can be found <a href="https://www.glfw.org/docs/latest/group__mods.html">here</a>. The action byte can have one of the following values, depending on what the keypress event was:
+
+<table>
+ <tr>
+  <th>Value</th>
+  <th>Meaning</th>
+ </tr>
+ <tr>
+  <td>0</td>
+  <td>The key was released</td>
+ </tr>
+ <tr>
+  <td>1</td>
+  <td>The key was pressed</td>
+ </tr>
+ <tr>
+  <td>2</td>
+  <td>The key was held down until it repeated (should only be used for inputting text)</td>
+ </tr>
+ <tr>
+  <td>4294967295 (-1 or [ffff'ffff]x)</td>
+  <td>Key unknown</td>
+ </tr>
+</table>
