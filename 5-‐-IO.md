@@ -148,20 +148,20 @@ As of v0.8-beta, input from the keyboard can be detected and read, when the wind
  <tr>
   <td rowspan="2">inp</td>
   <td>ld</td>
-  <td>The next keypress event in the <i>Keypress Queue</i> is dequeued and placed in the MDR in the format<br>[2 bytes 0s][1 byte action][1 byte modifiers][4 bytes GLFW key code].<br>If there are no keypresses in the <i>Keypress Queue</i>, the MDR is set to 0.</td>
+  <td>The next keypress event in the <i>Keypress Queue</i> is dequeued and placed in the <i>MDR</i> in the format<br>[2 bytes 0s][1 byte action][1 byte modifiers][4 bytes GLFW key code].<br>If there are no keypresses in the <i>Keypress Queue</i>, the <i>MDR</i> is set to 0.</td>
  </tr>
  <tr>
   <td>st</td>
-  <td>The next keypress event in the <i>Keypress Queue</i> is dequeued and placed in the MDR in the format<br>[2 bytes 0s][1 byte action][1 byte modifiers][4 bytes plaftorm-specific scancode].<br>If there are no keypresses in the <i>Keypress Queue</i>, the MDR is set to 0.</td>
+  <td>The next keypress event in the <i>Keypress Queue</i> is dequeued and placed in the <i>MDR</i> in the format<br>[2 bytes 0s][1 byte action][1 byte modifiers][4 bytes plaftorm-specific scancode].<br>If there are no keypresses in the <i>Keypress Queue</i>, the <i>MDR</i> is set to 0.</td>
  </tr>
  <tr>
   <td rowspan="2">out</td>
   <td>ld</td>
-  <td>The number of keypresses in the <i>Keypress Queue</i> is placed in the MDR</td>
+  <td>The number of keypresses in the <i>Keypress Queue</i> is placed in the <i>MDR</i></td>
  </tr>
  <tr>
   <td>st</td>
-  <td>The value stored in the MDR is interpreted as a GLFW key code, and translated into its corresponding platform-specific scancode. This value then overwrites the MDR.</td>
+  <td>The value stored in the <i>MDR</i> is interpreted as a GLFW key code, and translated into its corresponding platform-specific scancode. This value then overwrites the <i>MDR</i>.</td>
 </table>
 
 Different platforms will send different scancodes for the same keys, though they will remain consistent for the individual platforms.
