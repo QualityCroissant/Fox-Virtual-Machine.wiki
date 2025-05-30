@@ -211,6 +211,8 @@ As to how opcodes, operands, and data are stored in the binary format used by _F
  </tr>
 </table>
 
+Registers gp0-gp7 are implemented as of v0.8-beta:
+
 <table>
  <tr>
   <th>Register</th>
@@ -317,7 +319,11 @@ If _Input_ or _Output_ is the selected _Memory Channel_, the possible values for
  </tr>
  <tr>
   <td>3</td>
-  <td>Peripheral File Descriptor (currently unimplemented)</td>
+  <td>Keyboard (implemented as of v0.8-beta)</td>
+ </tr>
+ <tr>
+  <td>4+</td>
+  <td>Currently unimplemented</td>
  </tr>
 </table>
 
