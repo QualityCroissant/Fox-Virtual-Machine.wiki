@@ -376,3 +376,6 @@ iter:           pl fizzbuzz_iter mar
 
 end:            fi
 ```
+
+### Snake Game
+An implementation of the arcade game Snake can be found [here](https://github.com/QualityCroissant/Fox-Assembly-Snake-Game/blob/main/snake.fa)!
