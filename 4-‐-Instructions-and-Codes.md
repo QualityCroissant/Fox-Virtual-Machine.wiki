@@ -349,7 +349,7 @@ If _Input_ or _Output_ is the selected _Memory Channel_, the possible values for
     </tr>
    </table>
   </td>
-  <td>Replace all instances of <i>label</i> with the address of the instruction that it is placed before for the entirety of the source document</td>
+  <td>Replace all instances of <i>label</i> with the address of the data that it is placed before for the entirety of the source document</td>
  </tr>
  <tr>
   <td>[<i>text</i>]s</td>
