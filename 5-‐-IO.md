@@ -42,6 +42,8 @@ Each operation involving the _Screen Buffer_ requires a _st_ operation in the _i
 The structure of an instruction passed to the _Graphics API_ is always the instruction itself, followed by the parameters it expects.
 Some instructions return values. They do this by overwriting the memory in the cells after the instruction opcode. This means these cells must be occupied before executing these instructions.
 
+**Note: ** SWAP_BUFFERS can be called to ensure that the window is visible, even if SET_WINDOW_VISIBILITY has already been called.
+
 Each instruction supported by the _Graphics API_ can be seen in the table below:-
 
 <table>
