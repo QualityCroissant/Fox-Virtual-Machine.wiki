@@ -9,3 +9,4 @@ This wiki will describe how Fox architecture works, and how to
 use FVM and write programs for it.
 
 ![logo](https://github.com/user-attachments/assets/72dabab8-f564-4932-ad5c-c0fc9832bad5)
+.
