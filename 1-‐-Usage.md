@@ -18,3 +18,17 @@ Here is an example of the full process of compiling and running a _.fa_ applicat
 <code>$ cp myProgram.fb hardware/rom</code>
 
 <code>$ ./fvmr</code>
+
+Here is an example of doing the same thing with the v0.9 deb package version:
+
+<code>$ fvmalr myProgram.fa myProgram.fb</code>
+
+<code>$ fvmr</code>
+
+Or:
+
+<code>$ fvma myProgram.fa myProgram.fb</code>
+
+<code>$ fvmlr myProgram.fb</code>
+
+<code>$ fvmr</code>
