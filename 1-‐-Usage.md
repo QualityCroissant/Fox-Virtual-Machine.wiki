@@ -1,4 +1,5 @@
 **Important:** as of v0.4-alpha, _FVM_ now supports graphics, via GLFW + OpenGL. However, due to GLFW being a dependency, you must have it installed to use _FVM_.
+**But now:** If you are using the v0.9 deb package, you shouldn't have to worry about this!
 
 FVM is split into two parts: the assembler, and the virtual machine. One does not need to use the assembler to write programs, though it is provided to abstract machine-code writing whilst there are no high-level languages that use FVM as a backend! The creation of such things would be very welcomed.
 
